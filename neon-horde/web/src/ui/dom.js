@@ -65,8 +65,8 @@ export function iconCanvas(icon, cssSize, cls) {
   try { s = getSprite(shape, color, Math.round(cssSize * 0.32)); } catch (e) { s = null; }
   if (s && s.img) {
     const size = s.size || (s.half ? s.half * 2 : s.img.width);
-    const k = (cssSize * dpr) / size;
-    const d = size * k;
+    // scale so the visible shape (s.radius) fills ~42% of the box; glow may be cropped a bit
+    const d = s.radius > 0 ? Math.min(size * ((cssSize * 0.42) / s.radius), cssSize * 1.6) * dpr : cssSize * dpr;
     x.drawImage(s.img, (c.width - d) / 2, (c.height - d) / 2, d, d);
   } else {
     x.shadowColor = color;

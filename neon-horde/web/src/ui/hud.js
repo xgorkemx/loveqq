@@ -253,7 +253,7 @@ function build(G) {
   superImg = circleButton(L.superBtn.r, MAG, 'super', false, dpr);
   superGlow = circleButton(L.superBtn.r, MAG, 'super', true, dpr);
   pauseImg = pauseButton(L.pauseBtn.w, L.pauseBtn.h, dpr);
-  joyBase = joyImage(Math.round(58 * S), false, dpr);
+  joyBase = joyImage(60, false, dpr); // matches core/input.js JOY_R
   joyKnob = joyImage(Math.round(24 * S), true, dpr);
   coinSpr = safeSprite('coin', YEL, iconR);
   skullSpr = safeSprite('skull', '#e8e8ff', iconR);

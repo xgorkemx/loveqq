@@ -4,7 +4,7 @@ kotlin = "2.2.21"
 coreKtx = "1.18.0"
 activityKtx = "1.13.0"
 webkit = "1.18.0"
-playServicesAds = "25.6.0"
+playServicesAds = "25.5.0"   # 25.6.0 ships Kotlin 2.4 metadata (needs Kotlin >= 2.3 compiler)
 ump = "4.0.0"
 billing = "8.3.0"
 

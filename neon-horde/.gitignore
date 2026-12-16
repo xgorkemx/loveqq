@@ -18,3 +18,4 @@ android/keystore.properties
 tests/out/
 tests/node_modules/
 node_modules/
+android/.kotlin/

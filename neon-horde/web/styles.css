@@ -219,8 +219,10 @@ html, body {
   padding: 0.55em 1.4em;
   border: 2px solid var(--c);
   border-radius: 12px;
+  background: rgba(12, 10, 30, 0.92);
   background: linear-gradient(180deg, color-mix(in srgb, var(--c) 22%, transparent), color-mix(in srgb, var(--c) 8%, transparent));
   background-color: rgba(10, 8, 26, 0.7);
+  box-shadow: 0 0 10px var(--c), inset 0 0 12px var(--c);
   box-shadow: 0 0 10px var(--c), inset 0 0 12px color-mix(in srgb, var(--c) 45%, transparent);
   text-shadow: 0 0 8px var(--c);
   cursor: pointer;
@@ -281,8 +283,7 @@ html, body {
   display: inline-flex;
   align-items: center;
   gap: 0.35em;
-  min-width: 6.5em;
-  justify-content: flex-end;
+  justify-content: center;
   font-weight: 900;
   font-size: 1.2rem;
   color: var(--yel);
@@ -337,6 +338,7 @@ canvas.icon { display: block; flex: 0 0 auto; }
   background: linear-gradient(180deg, rgba(18, 14, 44, 0.92), rgba(8, 6, 22, 0.94));
   border: 2px solid var(--c);
   border-radius: 16px;
+  box-shadow: 0 0 18px var(--c), inset 0 0 22px var(--c);
   box-shadow: 0 0 18px color-mix(in srgb, var(--c) 70%, transparent), inset 0 0 22px color-mix(in srgb, var(--c) 18%, transparent);
   padding: clamp(10px, 2.6vh, 24px) clamp(14px, 2.4vw, 30px);
 }
@@ -434,10 +436,13 @@ canvas.icon { display: block; flex: 0 0 auto; }
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   gap: 0.25rem;
-  padding: clamp(8px, 2vh, 18px) clamp(8px, 1.2vw, 16px);
+  padding: clamp(8px, 2vh, 18px) clamp(8px, 1.2vw, 16px) clamp(52px, 8vh, 64px);
   border-radius: 16px;
+  border: 2px solid var(--c);
   border: 2px solid color-mix(in srgb, var(--c) 45%, transparent);
+  background: rgba(12, 10, 30, 0.92);
   background: linear-gradient(180deg, color-mix(in srgb, var(--c) 10%, rgba(10, 8, 26, 0.9)), rgba(8, 6, 22, 0.92));
   cursor: pointer;
   transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
@@ -445,6 +450,7 @@ canvas.icon { display: block; flex: 0 0 auto; }
 }
 .char-card.sel {
   border-color: var(--c);
+  box-shadow: 0 0 20px var(--c), inset 0 0 20px var(--c);
   box-shadow: 0 0 20px var(--c), inset 0 0 20px color-mix(in srgb, var(--c) 25%, transparent);
   transform: translateY(-4px);
 }
@@ -456,6 +462,7 @@ canvas.icon { display: block; flex: 0 0 auto; }
   display: flex;
   align-items: center;
   justify-content: center;
+  background: rgba(12, 10, 30, 0.92);
   background: radial-gradient(circle, color-mix(in srgb, var(--c) 30%, transparent), transparent 70%);
   animation: bob 2.4s ease-in-out infinite;
 }
@@ -535,10 +542,13 @@ canvas.icon { display: block; flex: 0 0 auto; }
   gap: 0.6rem;
   padding: 0.45rem 0.6rem;
   border-radius: 12px;
+  border: 1.5px solid var(--c);
   border: 1.5px solid color-mix(in srgb, var(--c) 50%, transparent);
+  background: rgba(12, 10, 30, 0.92);
   background: linear-gradient(90deg, color-mix(in srgb, var(--c) 12%, rgba(10, 8, 26, 0.9)), rgba(8, 6, 22, 0.9));
   min-height: 3.8rem;
 }
+.shop-item.maxed { border-color: var(--c); box-shadow: 0 0 10px var(--c); }
 .shop-item.maxed { border-color: var(--c); box-shadow: 0 0 10px color-mix(in srgb, var(--c) 60%, transparent); }
 .shop-info { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 0.12rem; }
 .shop-name { font-weight: 900; letter-spacing: 0.08em; font-size: 0.92rem; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -583,7 +593,9 @@ canvas.icon { display: block; flex: 0 0 auto; }
   padding: clamp(8px, 2vh, 18px) clamp(8px, 1.2vw, 16px) clamp(10px, 2.4vh, 20px);
   border-radius: 16px;
   border: 2px solid var(--c);
+  background: rgba(12, 10, 30, 0.92);
   background: linear-gradient(180deg, color-mix(in srgb, var(--c) 18%, rgba(12, 10, 30, 0.96)), rgba(8, 6, 22, 0.96));
+  box-shadow: 0 0 14px var(--c), inset 0 0 18px var(--c);
   box-shadow: 0 0 14px color-mix(in srgb, var(--c) 70%, transparent), inset 0 0 18px color-mix(in srgb, var(--c) 18%, transparent);
   cursor: pointer;
   opacity: 0;
@@ -616,6 +628,7 @@ canvas.icon { display: block; flex: 0 0 auto; }
   align-items: center;
   justify-content: center;
   border-radius: 50%;
+  background: rgba(12, 10, 30, 0.92);
   background: radial-gradient(circle, color-mix(in srgb, var(--c) 30%, transparent), transparent 70%);
 }
 .lv-icon canvas { width: 100% !important; height: 100% !important; }
@@ -689,6 +702,7 @@ canvas.icon { display: block; flex: 0 0 auto; }
   left: 50%; top: 50%;
   width: 300%; height: 300%;
   transform: translate(-50%, -50%) scale(0.2);
+  background: rgba(12, 10, 30, 0.92);
   background: repeating-conic-gradient(from 0deg, color-mix(in srgb, var(--c) 45%, transparent) 0deg 8deg, transparent 8deg 24deg);
   -webkit-mask-image: radial-gradient(circle, #000 10%, transparent 60%);
   mask-image: radial-gradient(circle, #000 10%, transparent 60%);
@@ -737,6 +751,7 @@ canvas.icon { display: block; flex: 0 0 auto; }
   height: clamp(52px, 18vh, 96px);
   border-radius: 50%;
   display: flex; align-items: center; justify-content: center;
+  background: rgba(12, 10, 30, 0.92);
   background: radial-gradient(circle, color-mix(in srgb, var(--c) 40%, transparent), transparent 70%);
 }
 .chest-item canvas { width: 100% !important; height: 100% !important; }
@@ -775,6 +790,7 @@ canvas.icon { display: block; flex: 0 0 auto; }
   min-width: 0;
   padding: 0.15rem 0.4rem;
   border-radius: 8px;
+  background: rgba(12, 10, 30, 0.92);
   background: color-mix(in srgb, var(--c) 10%, transparent);
   border-left: 3px solid var(--c);
 }
