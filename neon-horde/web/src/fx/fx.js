@@ -19,7 +19,6 @@ let G = null;
 let trauma = 0;
 let sparkBudget = 0, deathBudget = 0;
 let gemSparkT = 0, goldSparkT = 0, dashGhostT = 0, dashGhostEvery = 0;
-let simTime = 0;
 
 // screen-space state (decays in real time)
 let lastNow = 0, rdt = 0;
@@ -262,7 +261,6 @@ function onHeal() {
 
 // ---------------------------------------------------------------------------
 export function updateFx(g, dt) {
-  simTime += dt;
   updateParticles(dt);
   updateNumbers(dt);
   sparkBudget = 40;
