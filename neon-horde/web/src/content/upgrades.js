@@ -273,7 +273,8 @@ export function runRewardGold(G) {
   if (!run) return 0;
   const eco = G.content.economy;
   const greed = G.player && G.player.stats ? G.player.stats.greed : 1;
-  let g = run.gold + run.kills * eco.goldPerKill + (G.time / 60) * eco.goldPerMinute;
-  if (run.victory) g += eco.victoryBonus;
-  return Math.max(0, Math.floor(g * greed));
+  // Collected coins already include greed (core/world.js collectGold).
+  let bonus = run.kills * eco.goldPerKill + (G.time / 60) * eco.goldPerMinute;
+  if (run.victory) bonus += eco.victoryBonus;
+  return Math.max(0, Math.floor(run.gold + bonus * greed));
 }
